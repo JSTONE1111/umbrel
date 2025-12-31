@@ -67,7 +67,7 @@
 		"dot-prop": "^7.2.0",
 		"drivelist": "^12.0.2",
 		"execa": "^7.1.1",
-		"express": "^4.18.2",
+		"express": "^4.22.1",
 		"express-async-handler": "^1.2.0",
 		"express-jwt": "^8.4.1",
 		"express-session": "^1.17.3",
